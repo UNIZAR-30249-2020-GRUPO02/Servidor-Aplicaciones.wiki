@@ -1,1 +1,10 @@
-as
+En la carpeta servicio se dispone de una serie de servicios que utiliza el servidor de aplicaciones, se enumeran a continuación junto con su utilidad:
+* Servicio "EnviarEmail": Se utiliza para notificar a los usuarios la creación y cambios que se realizan de sus reservas.
+* Servicio "FiltrarBusquedaEspacios": Se emplea para para aplicar filtros a las búsquedas de los espacios de la aplicación permitiendo así obtener búsquedas de espacios por equipamiento, horario y algunas más complejas que emplean un objeto BusquedaDTO.
+* Servicio "FiltrarBusquedaReservas": Posee un único método que realiza búsquedas que se ciñen a unos requisitos concretos que son: edificio, tipo, fecha de inicio, fecha de fin, hora de inicio, hora de fin y estado.
+* Servicio "GerenteServicio": Se emplea exclusivamente para realizar el inicio de sesión de los gerentes de la aplicación.
+* Servicio "GestionReservas": Se usa para crear reservas y cambiar el estado de las mismas en su repositorio correspondiente.
+* Servicio "ModificarEspacio": Recibe un objeto DatosDTO con los datos que se desean renovar en un espacio en concreto y se modifican.
+* Servicio "ObtenerEspacios": Dispone de métodos para llamar a la búsqueda por id del repositorio espacios con "obtenerInformacion" y por edificio y tipo mediante la otra función disponible ("obtenerPorEdificioYTipo").
+* Servicio "ObtenerHorarios": Permite obtener los horarios de un espacio en un intervalo entre dos fecha mediante ("obtenerPorEspacioEntreFechas"), por fechas y días de la semana concretos ("obtenerPorEspaciosEntreFechasYDiasConcretos") y por último por día concreto ("obtenerPorEspacioYDia ").
+* Servicio "ObtenerReservas": Este servicio permite recuperar las reservas por id de la reserva("obtenerReservaPorId"), por id de espacio y dia concreto ("obtenerPorEspacioFechaYDia") y por id de espacio e intervalo de horas y días ("obtenerPorEspacioFechasYHoras").
