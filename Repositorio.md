@@ -1,0 +1,1 @@
+En la carpeta repositorio se cuenta con tres repositorios destinados a la búsqueda de espacios por id, y por edificio y tipo, a la búsqueda de gerentes por nombre de usuario y contraseña y a la búsqueda de reservas de dos maneras: por id, dia y estado y por id, estado, fechas y horas determinadas.
