@@ -1,0 +1,1 @@
+Esta carpeta se compone de 3 servicios que se utilizan para convertir los objetos valor a DTOs, los espacios a espacioDTO (exclusivamente, no a la inversa) y las reservas a reservaDTO y viceversa.
