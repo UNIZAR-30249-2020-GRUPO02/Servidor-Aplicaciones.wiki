@@ -1,0 +1,1 @@
+En esta carpeta se dispone de tres objetos valor los cuales son "Equipamiento", "Ubicacion" y "Usuario". Estos poseen principalmente sus constructores, métodos get/set de sus atributos y alguna función para modificar alguno de sus atributos como el atributo "cantidad" en "Equipamiento".
