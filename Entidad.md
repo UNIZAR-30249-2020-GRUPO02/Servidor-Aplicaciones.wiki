@@ -1,0 +1,1 @@
+En esta carpeta se almacenan las entidades "Espacio", "Gerente" y "Reserva" objetos que en el dominio del problema se consideró necesario dotar de una identidad. Estos archivos contienen principalmente los constructores de las entidades, sus métodos get/set y alguna operación de modificación de los mismos.
